@@ -1,0 +1,2 @@
+# Javascript-Revision
+<!-- This repository contains my JavaScript quick revision guide. It includes important concepts, code examples, and short explanations to help revise core JavaScript topics quickly. -->
